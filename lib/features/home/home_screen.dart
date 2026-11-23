@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:ielts_simulator/ads/ad_service.dart';
 import 'package:ielts_simulator/app.dart';
 import 'package:ielts_simulator/content/models/papers.dart';
@@ -7,6 +10,7 @@ import 'package:ielts_simulator/features/home/module_picker.dart';
 import 'package:ielts_simulator/features/home/progress_tab.dart';
 import 'package:ielts_simulator/features/home/tests_tab.dart';
 import 'package:ielts_simulator/features/practice/practice_tab.dart';
+import 'package:ielts_simulator/router.dart';
 import 'package:ielts_simulator/settings/settings_repository.dart';
 
 class HomeScreen extends ConsumerStatefulWidget {
@@ -37,7 +41,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 .read(moduleProvider.notifier)
                 .choose(current == ExamModule.academic ? ExamModule.general : ExamModule.academic),
           ),
-          const SizedBox(width: 8),
+          IconButton(
+            icon: const Icon(Icons.info_outline),
+            tooltip: l10n.about,
+            onPressed: () => unawaited(context.push(Routes.about)),
+          ),
         ],
       ),
       body: switch (_tab) {

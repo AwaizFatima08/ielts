@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:ielts_simulator/attempts/attempt.dart';
+import 'package:ielts_simulator/features/about/about_screen.dart';
 import 'package:ielts_simulator/features/exam/exam_run_screen.dart';
 import 'package:ielts_simulator/features/home/home_screen.dart';
 import 'package:ielts_simulator/features/practice/practice_unit_screen.dart';
@@ -20,12 +21,14 @@ abstract final class Routes {
   static String selfCheck(String attemptId, ExamSection section) =>
       '/attempt/$attemptId/rate/${section.name}';
   static String practice(String unitId) => '/practice/$unitId';
+  static const about = '/about';
 }
 
 final routerProvider = Provider<GoRouter>(
   (ref) => GoRouter(
     routes: [
       GoRoute(path: Routes.home, builder: (context, state) => const HomeScreen()),
+      GoRoute(path: Routes.about, builder: (context, state) => const AboutScreen()),
       GoRoute(
         path: '/test/:testId',
         builder: (context, state) => TestDetailScreen(testId: state.pathParameters['testId']!),

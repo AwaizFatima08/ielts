@@ -1,7 +1,7 @@
 # Release and hosting kit: English Language Test Simulator
 
 ## Build
-- Package `com.homilabs.ielts_simulator` (locked after the first Play upload) · version 1.0.0 (versionCode 1).
+- Package `com.homilabs.ielts_simulator` (locked after the first Play upload) · version 1.0.1 (versionCode 2).
 - Bundle: `releases/v1.0.0-1/ielts-simulator-1.0.0-1.aab` (52.6 MB, signed with the upload key).
   SHA-256 of the file: `1592f542ce65012b09b326ad9bfff1a64b47a2c8736e266cff0c8baf24c5548f`.
 - Rebuild: `flutter build appbundle --release`, then `./gradlew --stop` in `android/`. Signing reads

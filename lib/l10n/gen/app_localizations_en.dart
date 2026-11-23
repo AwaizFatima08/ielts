@@ -70,6 +70,30 @@ class AppLocalizationsEn extends AppLocalizations {
       'Independent practice app by HomiLabs. Not affiliated with or endorsed by IELTS, the British Council, IDP or Cambridge University Press & Assessment. All questions are original.';
 
   @override
+  String get about => 'About';
+
+  @override
+  String get version => 'Version 1.0.1';
+
+  @override
+  String get website => 'Website';
+
+  @override
+  String get privacy => 'Privacy policy';
+
+  @override
+  String get terms => 'Terms of use';
+
+  @override
+  String get contact => 'Contact: homilabs.smc@gmail.com';
+
+  @override
+  String get rateApp => 'Rate this app on Google Play';
+
+  @override
+  String get moreFromHomiLabs => 'More from HomiLabs';
+
+  @override
   String get drill => 'Drill';
 
   @override

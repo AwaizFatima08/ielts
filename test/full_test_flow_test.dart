@@ -10,6 +10,7 @@ import 'package:ielts_simulator/attempts/attempt_repository.dart';
 import 'package:ielts_simulator/content/content_repository.dart';
 import 'package:ielts_simulator/content/models/papers.dart';
 import 'package:ielts_simulator/core/result.dart';
+import 'package:ielts_simulator/core/review_prompt.dart';
 import 'package:ielts_simulator/services/audio_service.dart';
 import 'package:ielts_simulator/services/recorder_service.dart';
 import 'package:ielts_simulator/settings/settings_repository.dart';
@@ -32,6 +33,13 @@ class _MemoryStore implements AttemptStore {
 
   @override
   Future<void> write(String contents) async => this.contents = contents;
+}
+
+class _CountingReview implements ReviewPrompter {
+  int finished = 0;
+
+  @override
+  Future<void> mockFinished() async => finished++;
 }
 
 class _FakeSettings implements SettingsRepository {
@@ -96,6 +104,7 @@ void main() {
     tester.view.devicePixelRatio = 2.625;
     addTearDown(tester.view.reset);
     final store = _MemoryStore();
+    final review = _CountingReview();
     final container = ProviderContainer(
       overrides: [
         assetBundleProvider.overrideWithValue(_DiskBundle()),
@@ -103,6 +112,7 @@ void main() {
         settingsRepositoryProvider.overrideWithValue(_FakeSettings()),
         audioServiceProvider.overrideWithValue(_SilentAudio()),
         recorderServiceProvider.overrideWithValue(_FakeRecorder()),
+        reviewPrompterProvider.overrideWithValue(review),
       ],
     );
     addTearDown(container.dispose);
@@ -164,5 +174,6 @@ void main() {
     expect(attempt.essays.first, contains('line graph'));
     expect(attempt.recordings, isNotEmpty);
     expect(attempt.finishedSections, ExamSection.values);
+    expect(review.finished, 1, reason: 'the fresh report counts one finished mock');
   });
 }

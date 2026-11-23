@@ -176,6 +176,54 @@ abstract class AppLocalizations {
   /// **'Independent practice app by HomiLabs. Not affiliated with or endorsed by IELTS, the British Council, IDP or Cambridge University Press & Assessment. All questions are original.'**
   String get disclaimer;
 
+  /// No description provided for @about.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get about;
+
+  /// No description provided for @version.
+  ///
+  /// In en, this message translates to:
+  /// **'Version 1.0.1'**
+  String get version;
+
+  /// No description provided for @website.
+  ///
+  /// In en, this message translates to:
+  /// **'Website'**
+  String get website;
+
+  /// No description provided for @privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy policy'**
+  String get privacy;
+
+  /// No description provided for @terms.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of use'**
+  String get terms;
+
+  /// No description provided for @contact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact: homilabs.smc@gmail.com'**
+  String get contact;
+
+  /// No description provided for @rateApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate this app on Google Play'**
+  String get rateApp;
+
+  /// No description provided for @moreFromHomiLabs.
+  ///
+  /// In en, this message translates to:
+  /// **'More from HomiLabs'**
+  String get moreFromHomiLabs;
+
   /// No description provided for @drill.
   ///
   /// In en, this message translates to:

@@ -7,6 +7,7 @@ import 'package:ielts_simulator/ads/ad_service.dart';
 import 'package:ielts_simulator/app.dart';
 import 'package:ielts_simulator/attempts/attempt.dart';
 import 'package:ielts_simulator/attempts/attempt_repository.dart';
+import 'package:ielts_simulator/core/review_prompt.dart';
 import 'package:ielts_simulator/core/scoring.dart';
 import 'package:ielts_simulator/router.dart';
 import 'package:ielts_simulator/ui/async_value_view.dart';
@@ -44,7 +45,9 @@ class _ResultsViewState extends ConsumerState<_ResultsView> {
   @override
   void initState() {
     super.initState();
-    if (widget.fresh) unawaited(ref.read(adServiceProvider).showReportInterstitial());
+    if (!widget.fresh) return;
+    unawaited(ref.read(adServiceProvider).showReportInterstitial());
+    unawaited(ref.read(reviewPrompterProvider).mockFinished());
   }
 
   @override
