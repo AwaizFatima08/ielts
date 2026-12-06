@@ -36,13 +36,17 @@ After editing `website/`, re-upload and flush the cache again.
 | Category | Education |
 | Track | Start with **Internal testing**, then Closed testing; a new personal developer account needs 12 testers for 14 days before production |
 
+**Store title: `English Test Simulator`. Never put an exam brand (IELTS etc.) in the title.**
+
 **App name** (Play allows 30 characters; "English Language Test Simulator" is 31, so the store title needs one shorter, e.g. `English Language Test Sim` is poor — prefer `Language Test Simulator` (23) or `English Test Simulator` (22). The app's own name on the phone is the full one.)
 
-**Short description** (80 max): `IELTS-style mock tests with a real test-day timer, reports and practice drills.`
+**Short description** (80 max): `Independent mock tests with a real test-day timer, reports and practice drills.` (no exam brand; Play flagged the brand in the title, 25 Nov 2026, see `docs/play-suspension-2026-11-25.md`)
 
 **Full description**:
 ```
-Practise for the IELTS test the way it feels on the day. English Test Simulator gives you full-length IELTS-style mock tests with the real timings, estimated bands and a practice library that covers every part of the exam. Test 1 is ready now; more tests are on the way.
+Independent practice app. Not affiliated with or endorsed by IELTS, the British Council, IDP or Cambridge.
+
+Practise for an English-language exam the way it feels on the day. English Test Simulator gives you full-length mock tests with the real timings, estimated bands and a practice library that covers every part of the test. Test 1 is ready now; more tests are on the way.
 
 MOCK TESTS
 • Listening: four parts, 40 questions, with reading time and two minutes at the end to check. Recordings are being added test by test; until a recording is ready the section runs on its timer without sound and the app says so.
@@ -68,9 +72,10 @@ English Test Simulator is independent practice material by HomiLabs. It is not a
 ```
 
 ## AdMob
-- Account homilabs.smc@gmail.com, app **English Language Test Simulator** — app ID `ca-app-pub-2087846699268567~7135036289`.
-- Units: banner `ca-app-pub-2087846699268567/4129598992`, interstitial `ca-app-pub-2087846699268567/8911152384`. Debug builds use Google test units.
-- The app shows "Limited ad serving" until the Play listing is live and linked: after publishing, AdMob → Apps → this app → Add store (com.homilabs.ielts_simulator).
+- Account homilabs.smc@gmail.com, app **English Test Simulator** (package `com.homilabs.englishtest`, created 6 Dec 2026) — app ID `ca-app-pub-2087846699268567~8555010264`.
+- Units: banner `ca-app-pub-2087846699268567/4646333657`, interstitial `ca-app-pub-2087846699268567/1773979490`.
+- The old AdMob app `~7135036289` belongs to the suspended `com.homilabs.ielts_simulator`; do not reuse its units. Debug builds use Google test units.
+- The app shows "Limited ad serving" until the Play listing is live and linked: after publishing, AdMob → Apps → this app → Add store (com.homilabs.englishtest).
 - Consent: Google UMP form (configure the message under AdMob → Privacy & messaging if you want a custom EEA/UK message).
 
 ## Before production (open items)

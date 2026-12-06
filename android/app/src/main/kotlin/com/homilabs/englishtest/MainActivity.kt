@@ -1,4 +1,4 @@
-package com.homilabs.ielts_simulator
+package com.homilabs.englishtest
 
 import io.flutter.embedding.android.FlutterActivity
 

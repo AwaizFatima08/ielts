@@ -1,10 +1,10 @@
 import 'dart:async';
 
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/core/clock.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/core/clock.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// Time left until the given end time, ticking once a second and stopping at zero.
 final countdownProvider = StreamProvider.autoDispose.family<Duration, DateTime>((

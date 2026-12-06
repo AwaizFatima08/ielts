@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "English Language Test Simulator",
+  "appTitle": "English Test Simulator",
   "academicShort": "Academic",
   "generalShort": "General",
   "answerTimeLeft": "Answer time left {time}",

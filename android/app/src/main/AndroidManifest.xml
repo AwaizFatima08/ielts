@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
     <application
-        android:label="English Language Test Simulator"
+        android:label="English Test Simulator"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
@@ -34,7 +34,7 @@
         <!-- AdMob app id (HomiLabs account, homilabs.smc@gmail.com) (see docs/release-and-hosting.md). -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-2087846699268567~7135036289" />
+            android:value="ca-app-pub-2087846699268567~8555010264" />
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />

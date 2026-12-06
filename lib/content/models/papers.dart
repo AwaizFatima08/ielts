@@ -1,5 +1,5 @@
-import 'package:ielts_simulator/content/models/json_reader.dart';
-import 'package:ielts_simulator/content/models/question_group.dart';
+import 'package:english_test_simulator/content/models/json_reader.dart';
+import 'package:english_test_simulator/content/models/question_group.dart';
 
 /// Academic or General Training. Listening and Speaking are shared.
 enum ExamModule { academic, general }

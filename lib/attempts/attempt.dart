@@ -1,9 +1,9 @@
 import 'dart:convert';
 
+import 'package:english_test_simulator/content/models/json_reader.dart';
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/core/scoring.dart' as scoring;
 import 'package:flutter/foundation.dart';
-import 'package:ielts_simulator/content/models/json_reader.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/core/scoring.dart' as scoring;
 
 /// The four sections of the test, in exam order.
 enum ExamSection { listening, reading, writing, speaking }

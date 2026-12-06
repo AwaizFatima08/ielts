@@ -15,7 +15,7 @@ val keyProps = Properties().apply {
 }
 
 android {
-    namespace = "com.homilabs.ielts_simulator"
+    namespace = "com.homilabs.englishtest"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -30,7 +30,7 @@ android {
 
     defaultConfig {
         // Locked: never change after the first Play upload.
-        applicationId = "com.homilabs.ielts_simulator"
+        applicationId = "com.homilabs.englishtest"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

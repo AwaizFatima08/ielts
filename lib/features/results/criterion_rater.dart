@@ -1,6 +1,6 @@
+import 'package:english_test_simulator/content/models/practice.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:ielts_simulator/content/models/practice.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// One criterion: pick a band 4–9 and read what that band looks like.
 class CriterionRater extends StatelessWidget {

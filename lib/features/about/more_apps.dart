@@ -9,4 +9,4 @@ const moreApps = [
 /// A Play link tagged so Play Console reports installs that came from this app.
 String playLink(String package) =>
     'https://play.google.com/store/apps/details?id=$package'
-    '&referrer=utm_source%3Dielts_simulator%26utm_medium%3Dapp%26utm_campaign%3Dcrosspromo';
+    '&referrer=utm_source%3Denglishtest%26utm_medium%3Dapp%26utm_campaign%3Dcrosspromo';

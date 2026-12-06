@@ -1,10 +1,10 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/content/models/question_group.dart';
+import 'package:english_test_simulator/features/exam/widgets/choice_views.dart';
+import 'package:english_test_simulator/features/exam/widgets/gap_group_view.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/content/models/question_group.dart';
-import 'package:ielts_simulator/features/exam/widgets/choice_views.dart';
-import 'package:ielts_simulator/features/exam/widgets/gap_group_view.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// The candidate's answers for a paper plus how to change them.
 @immutable

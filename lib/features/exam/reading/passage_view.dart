@@ -1,7 +1,7 @@
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// A reading text with its title and lettered paragraphs. Text is
 /// selectable so candidates can mark it with the system selection tools.

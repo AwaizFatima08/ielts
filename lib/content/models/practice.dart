@@ -1,6 +1,6 @@
-import 'package:ielts_simulator/content/models/json_reader.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/content/models/question_group.dart';
+import 'package:english_test_simulator/content/models/json_reader.dart';
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/content/models/question_group.dart';
 
 /// Skill a practice unit belongs to; drives grouping on the practice screen.
 enum PracticeSkill { testOverview, listening, reading, writing, speaking, vocabulary }

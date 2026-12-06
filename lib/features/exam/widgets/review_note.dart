@@ -1,6 +1,6 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// Marking shown under a question in review mode: right/wrong, the
 /// accepted answer and why.

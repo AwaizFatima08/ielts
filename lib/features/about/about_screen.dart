@@ -1,9 +1,9 @@
 import 'dart:async';
 
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/features/about/more_apps.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/features/about/more_apps.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// App info, site links, Rate this app and related HomiLabs apps.
@@ -33,7 +33,7 @@ class AboutScreen extends StatelessWidget {
           ListTile(title: Text(l10n.contact)),
           ListTile(
             title: Text(l10n.rateApp),
-            onTap: () => _open(playLink('com.homilabs.ielts_simulator')),
+            onTap: () => _open(playLink('com.homilabs.englishtest')),
           ),
           const SizedBox(height: AppSpacing.md),
           Text(l10n.moreFromHomiLabs, style: Theme.of(context).textTheme.titleMedium),

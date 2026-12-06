@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 const _seriesColors = [
   Color(0xFF1B3557),

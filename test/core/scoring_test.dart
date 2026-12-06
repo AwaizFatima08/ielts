@@ -1,5 +1,5 @@
+import 'package:english_test_simulator/core/scoring.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ielts_simulator/core/scoring.dart';
 
 void main() {
   group('answers', () {

@@ -1,7 +1,7 @@
 # English Language Test Simulator (HomiLabs) — project notes
 
 Flutter Android app: timed IELTS mock tests (Academic + General Training) and a practice library.
-Package `ielts_simulator`, app id `com.homilabs.ielts_simulator`.
+Package `english_test_simulator`, app id `com.homilabs.englishtest` (new package after the Play suspension of `com.homilabs.ielts_simulator`, 25 Nov 2026: never put an exam brand in the title, icon or package; see docs/play-suspension-2026-11-25.md).
 
 ## Locations
 - Code: `/mnt/storage/projects/ielts` · GitHub `AwaizFatima08/ielts` (public repo)

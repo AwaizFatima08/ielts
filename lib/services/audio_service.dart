@@ -1,7 +1,7 @@
+import 'package:english_test_simulator/content/content_repository.dart';
+import 'package:english_test_simulator/core/result.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/content/content_repository.dart';
-import 'package:ielts_simulator/core/result.dart';
 import 'package:just_audio/just_audio.dart';
 
 /// Plays listening clips and the candidate's own recordings.

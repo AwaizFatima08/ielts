@@ -1,5 +1,5 @@
+import 'package:english_test_simulator/content/models/papers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Stores small preferences: the module the candidate is preparing for.

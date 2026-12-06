@@ -1,12 +1,12 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/content/content_repository.dart';
+import 'package:english_test_simulator/content/models/practice.dart';
+import 'package:english_test_simulator/router.dart';
+import 'package:english_test_simulator/ui/async_value_view.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/content/content_repository.dart';
-import 'package:ielts_simulator/content/models/practice.dart';
-import 'package:ielts_simulator/router.dart';
-import 'package:ielts_simulator/ui/async_value_view.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// Study guides and drills, grouped by skill.
 class PracticeTab extends ConsumerWidget {

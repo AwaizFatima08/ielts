@@ -1,9 +1,9 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/content/models/question_group.dart';
+import 'package:english_test_simulator/features/exam/widgets/question_group_view.dart';
+import 'package:english_test_simulator/features/exam/widgets/review_note.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/content/models/question_group.dart';
-import 'package:ielts_simulator/features/exam/widgets/question_group_view.dart';
-import 'package:ielts_simulator/features/exam/widgets/review_note.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// Boxed list of options ("List of Headings", word bank, features).
 class OptionsBox extends StatelessWidget {

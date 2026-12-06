@@ -7,8 +7,8 @@ abstract final class AdIds {
   static const _testInterstitial = 'ca-app-pub-3940256099942544/1033173712';
 
   // Real units from the HomiLabs AdMob account (homilabs.smc@gmail.com).
-  static const _liveBanner = 'ca-app-pub-2087846699268567/4129598992';
-  static const _liveInterstitial = 'ca-app-pub-2087846699268567/8911152384';
+  static const _liveBanner = 'ca-app-pub-2087846699268567/4646333657';
+  static const _liveInterstitial = 'ca-app-pub-2087846699268567/1773979490';
 
   static String get banner => kReleaseMode ? _liveBanner : _testBanner;
   static String get interstitial => kReleaseMode ? _liveInterstitial : _testInterstitial;

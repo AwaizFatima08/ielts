@@ -1,5 +1,5 @@
-import 'package:ielts_simulator/content/models/json_reader.dart';
-import 'package:ielts_simulator/core/scoring.dart';
+import 'package:english_test_simulator/content/models/json_reader.dart';
+import 'package:english_test_simulator/core/scoring.dart';
 
 /// A lettered/numbered option in a multiple-choice or matching group.
 class ChoiceOption {

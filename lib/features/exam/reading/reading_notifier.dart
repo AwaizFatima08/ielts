@@ -1,13 +1,13 @@
+import 'package:english_test_simulator/attempts/attempt.dart';
+import 'package:english_test_simulator/attempts/attempt_repository.dart';
+import 'package:english_test_simulator/content/content_repository.dart';
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/content/models/question_group.dart';
+import 'package:english_test_simulator/core/clock.dart';
+import 'package:english_test_simulator/core/scoring.dart';
+import 'package:english_test_simulator/features/exam/section_key.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/attempts/attempt.dart';
-import 'package:ielts_simulator/attempts/attempt_repository.dart';
-import 'package:ielts_simulator/content/content_repository.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/content/models/question_group.dart';
-import 'package:ielts_simulator/core/clock.dart';
-import 'package:ielts_simulator/core/scoring.dart';
-import 'package:ielts_simulator/features/exam/section_key.dart';
 
 @immutable
 class ReadingState {

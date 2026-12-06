@@ -1,8 +1,8 @@
+import 'package:english_test_simulator/attempts/attempt.dart';
+import 'package:english_test_simulator/attempts/attempt_repository.dart';
+import 'package:english_test_simulator/content/models/practice.dart';
+import 'package:english_test_simulator/core/result.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/attempts/attempt.dart';
-import 'package:ielts_simulator/attempts/attempt_repository.dart';
-import 'package:ielts_simulator/content/models/practice.dart';
-import 'package:ielts_simulator/core/result.dart';
 
 /// Ratings being edited: criterion slot → band. Writing slots are
 /// `"1:<id>"` / `"2:<id>"` (task number); Speaking slots are `"<id>"`.

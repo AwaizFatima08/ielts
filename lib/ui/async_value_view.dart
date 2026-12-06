@@ -1,8 +1,8 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/core/result.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/core/result.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// Standard loading / error / data rendering for an [AsyncValue].
 class AsyncValueView<T> extends StatelessWidget {

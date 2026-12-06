@@ -1,12 +1,12 @@
 import 'dart:async';
 
+import 'package:english_test_simulator/ads/ad_service.dart';
+import 'package:english_test_simulator/ads/google_ad_service.dart';
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/core/clock.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/ads/ad_service.dart';
-import 'package:ielts_simulator/ads/google_ad_service.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/core/clock.dart';
 
 void main() {
   FlutterError.onError = (details) {

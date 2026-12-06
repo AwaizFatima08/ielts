@@ -1,14 +1,14 @@
+import 'package:english_test_simulator/attempts/attempt.dart';
+import 'package:english_test_simulator/features/about/about_screen.dart';
+import 'package:english_test_simulator/features/exam/exam_run_screen.dart';
+import 'package:english_test_simulator/features/home/home_screen.dart';
+import 'package:english_test_simulator/features/practice/practice_unit_screen.dart';
+import 'package:english_test_simulator/features/results/answer_review_screen.dart';
+import 'package:english_test_simulator/features/results/results_screen.dart';
+import 'package:english_test_simulator/features/results/self_check_screen.dart';
+import 'package:english_test_simulator/features/tests/test_detail_screen.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:ielts_simulator/attempts/attempt.dart';
-import 'package:ielts_simulator/features/about/about_screen.dart';
-import 'package:ielts_simulator/features/exam/exam_run_screen.dart';
-import 'package:ielts_simulator/features/home/home_screen.dart';
-import 'package:ielts_simulator/features/practice/practice_unit_screen.dart';
-import 'package:ielts_simulator/features/results/answer_review_screen.dart';
-import 'package:ielts_simulator/features/results/results_screen.dart';
-import 'package:ielts_simulator/features/results/self_check_screen.dart';
-import 'package:ielts_simulator/features/tests/test_detail_screen.dart';
 
 abstract final class Routes {
   static const home = '/';

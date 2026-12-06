@@ -1,8 +1,8 @@
+import 'package:english_test_simulator/l10n/gen/app_localizations.dart';
+import 'package:english_test_simulator/router.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/l10n/gen/app_localizations.dart';
-import 'package:ielts_simulator/router.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 class IeltsApp extends ConsumerWidget {
   const IeltsApp({super.key});

@@ -1,10 +1,10 @@
 import 'dart:async';
 
+import 'package:english_test_simulator/ads/ad_ids.dart';
+import 'package:english_test_simulator/ads/ad_service.dart';
+import 'package:english_test_simulator/core/clock.dart';
 import 'package:flutter/widgets.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
-import 'package:ielts_simulator/ads/ad_ids.dart';
-import 'package:ielts_simulator/ads/ad_service.dart';
-import 'package:ielts_simulator/core/clock.dart';
 
 /// AdMob implementation. Consent (Google's UMP form) comes first; no ad is
 /// requested until the SDK says requests are allowed.

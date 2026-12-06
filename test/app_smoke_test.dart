@@ -1,9 +1,9 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/attempts/attempt_repository.dart';
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/settings/settings_repository.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/attempts/attempt_repository.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/settings/settings_repository.dart';
 
 class _MemoryStore implements AttemptStore {
   String? contents;

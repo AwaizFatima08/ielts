@@ -1,9 +1,9 @@
+import 'package:english_test_simulator/app.dart';
+import 'package:english_test_simulator/content/models/papers.dart';
+import 'package:english_test_simulator/settings/settings_repository.dart';
+import 'package:english_test_simulator/ui/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:ielts_simulator/app.dart';
-import 'package:ielts_simulator/content/models/papers.dart';
-import 'package:ielts_simulator/settings/settings_repository.dart';
-import 'package:ielts_simulator/ui/theme.dart';
 
 /// First-launch choice between Academic and General Training.
 class ModulePickerScreen extends ConsumerWidget {
